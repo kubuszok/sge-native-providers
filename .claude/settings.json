@@ -9,6 +9,8 @@
   },
   "enabledPlugins": {
     "sbt-kubuszok@kubuszok": true,
-    "multiarch-scala@kubuszok": true
+    "multiarch-scala@kubuszok": true,
+    "sbt@kubuszok": true,
+    "metals@kubuszok": true
   }
 }
