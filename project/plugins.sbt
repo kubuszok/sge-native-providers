@@ -1,5 +1,5 @@
 // kubuszok plugin (bundles: sbt-git, sbt-pgp, and more)
-addSbtPlugin("com.kubuszok" % "sbt-kubuszok" % "0.2.5")
+addSbtPlugin("com.kubuszok" % "sbt-kubuszok" % "0.2.7")
 
 ThisBuild / libraryDependencySchemes += "org.scala-lang.modules" %% "scala-xml" % VersionScheme.Always
 
